@@ -1,0 +1,273 @@
+/* Estilos simples do projeto. O Bootstrap CSS é carregado separadamente. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #212529;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+a { text-decoration: none; }
+
+/* Menu */
+.site-navbar {
+  width: 100%;
+  background: #f5f6f7;
+  border-bottom: 1px solid #ddd;
+}
+.nav-container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  min-height: 62px;
+  padding: 10px 18px;
+}
+.navbar-brand {
+  color: #212529;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nav-menu a {
+  display: block;
+  padding: 9px 16px;
+  color: #4b5055;
+  border-radius: 22px;
+}
+.nav-menu a:hover { color: #111; background: #e9ecef; }
+.nav-menu a.active { color: #084298; background: #0d8bf2; }
+
+/* Página inicial */
+.home-main { padding: 8px 2px 28px; }
+.home-main h1 {
+  margin: 0 0 12px;
+  font-size: 2.45rem;
+  line-height: 1.2;
+  font-weight: 500;
+}
+.home-intro {
+  margin: 0 0 56px;
+  max-width: 1250px;
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+.news-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+.news-grid > .news-col {
+  width: auto;
+  max-width: none;
+  padding: 0;
+}
+.news-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  background: #fff;
+}
+.card-image-placeholder {
+  display: flex;
+  align-items: flex-start;
+  min-height: 46px;
+  padding: 8px 7px;
+  border-bottom: 1px solid #ccc;
+  background: #fff;
+  color: #555;
+  font-size: .9rem;
+}
+.news-card .card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 22px 28px 24px;
+}
+.news-card .card-title {
+  margin: 0 0 14px;
+  font-size: 1.35rem;
+  line-height: 1.3;
+  font-weight: 600;
+}
+.news-card .card-text {
+  flex: 1;
+  margin: 0 0 14px;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+.news-card .btn { margin-top: auto; }
+.btn {
+  display: inline-block;
+  padding: 9px 17px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+  cursor: pointer;
+}
+.btn-primary { background: #0d8bf2; border-color: #0d8bf2; color: #fff; }
+.btn-primary:hover { background: #0877d1; color: #fff; }
+.btn-accent { background: #7952d6; border-color: #7952d6; color: #fff; }
+.btn-success { background: #20ad70; border-color: #20ad70; color: #fff; }
+.btn-danger { background: #dc3545; border-color: #dc3545; color: #fff; }
+
+.home-section { margin-top: 34px; }
+.home-section h2 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+  line-height: 1.25;
+  font-weight: 500;
+}
+
+/* Carrossel simples: os slides mudam usando apenas HTML e CSS. */
+.carousel-simple {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+}
+.carousel-radio {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.player-slide { display: none; text-align: center; }
+#player-slide-1:checked ~ .carousel-slides .slide-1,
+#player-slide-2:checked ~ .carousel-slides .slide-2,
+#player-slide-3:checked ~ .carousel-slides .slide-3 { display: block; }
+.player-image-placeholder {
+  display: flex;
+  min-height: 175px;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #f4f4f4;
+  color: #555;
+}
+.player-slide p { margin: 10px 0 12px; }
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-top: 1px solid #ddd;
+  background: #fff;
+}
+.carousel-control-set { display: none; gap: 6px; }
+#player-slide-1:checked ~ .carousel-controls .controls-1,
+#player-slide-2:checked ~ .carousel-controls .controls-2,
+#player-slide-3:checked ~ .carousel-controls .controls-3 { display: flex; }
+.carousel-arrow {
+  display: inline-flex;
+  width: 38px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: #f1f2f3;
+  color: #555;
+  cursor: pointer;
+  font-size: 1.4rem;
+}
+.carousel-indicators { display: flex; align-items: center; gap: 7px; }
+.carousel-indicators label {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #bbb;
+  cursor: pointer;
+}
+#player-slide-1:checked ~ .carousel-controls label[for="player-slide-1"],
+#player-slide-2:checked ~ .carousel-controls label[for="player-slide-2"],
+#player-slide-3:checked ~ .carousel-controls label[for="player-slide-3"] { background: #0d8bf2; }
+.clubs-section { margin-top: 36px; }
+.club-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.club-buttons .btn { min-width: 112px; }
+
+/* Páginas internas */
+.secondary-main {
+  display: flex;
+  min-height: calc(100vh - 125px);
+  align-items: center;
+  justify-content: center;
+  padding: 24px 18px;
+}
+.secondary-panel { width: 100%; max-width: 1050px; text-align: center; }
+.secondary-panel h1 {
+  margin: 0 0 12px;
+  font-size: 2.2rem;
+  line-height: 1.25;
+  font-weight: 500;
+}
+.secondary-lead { margin: 0 auto 18px; max-width: 850px; font-size: 1.08rem; }
+.competition-placeholder, .team-image-placeholder {
+  display: flex;
+  min-height: 225px;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border: 1px dashed #aaa;
+  background: #f7f7f7;
+  color: #555;
+  text-align: center;
+}
+.competition-placeholder p, .team-image-placeholder p { margin: 0; }
+.back-link { margin-top: 16px; }
+.team-content {
+  display: grid;
+  grid-template-columns: minmax(220px, .85fr) minmax(0, 1.15fr);
+  gap: 18px;
+  align-items: stretch;
+  margin-top: 20px;
+  text-align: left;
+}
+.team-image-placeholder { min-height: 210px; }
+.achievement-box { padding: 18px; border: 1px solid #ccc; }
+.achievement-box h2 { margin: 0 0 12px; font-size: 1.25rem; font-weight: 600; }
+.achievement-list { margin: 0; padding-left: 22px; }
+.achievement-list li { margin: 7px 0; }
+.site-footer {
+  padding: 15px 18px;
+  border-top: 1px solid #ddd;
+  background: #f7f7f7;
+  color: #555;
+  text-align: center;
+  font-size: .9rem;
+}
+.site-footer p { margin: 3px 0; }
+.site-footer strong { color: #212529; }
+.secondary-footer { padding: 10px 18px; }
+
+@media (max-width: 1050px) {
+  .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news-card .card-body { padding: 18px; }
+}
+@media (max-width: 650px) {
+  .nav-container { align-items: flex-start; flex-direction: column; gap: 5px; }
+  .nav-menu { gap: 2px; }
+  .nav-menu a { padding: 7px 10px; }
+  .home-main h1 { font-size: 2rem; }
+  .home-intro { margin-bottom: 28px; }
+  .news-grid { grid-template-columns: 1fr; }
+  .team-content { grid-template-columns: 1fr; }
+  .secondary-main { min-height: auto; padding: 28px 15px; }
+  .competition-placeholder { min-height: 175px; }
+}

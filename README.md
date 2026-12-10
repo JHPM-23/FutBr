@@ -1,0 +1,1 @@
+Pensei em fazer um site sobre o futebol brasileiro nessa temporada, primeiro porque foi uma temporada boa para o Palmeiras e segundo que seria um contraste entre o meu primeiro projeto de IW (que também tinha relação com futebol) desse ano e o último, claro que não é exatemente a mesma coisa, mas dá pra ver o quanto eu melhorei.
